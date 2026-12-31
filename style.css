@@ -660,3 +660,43 @@ body {
     max-width: 100%;
     overflow-x: hidden;
 }
+@media (max-width: 600px) {
+
+    .contact-hero {
+        padding: 50px 5%;
+    }
+
+    .contact-hero h1 {
+        font-size: 38px;
+    }
+
+    .contact-hero p {
+        font-size: 15px;
+    }
+
+    .contact-section {
+        margin: 30px 5%;
+        gap: 25px;
+    }
+
+    .contact-form-container {
+        padding: 20px;
+    }
+
+    .contact-form-container h2,
+    .contact-info h2 {
+        font-size: 21px;
+    }
+
+    .form-group {
+        margin-right: 0;
+    }
+
+    .contact-btn {
+        width: 100%;
+    }
+
+    .contact-info {
+        padding: 10px 0;
+    }
+}
